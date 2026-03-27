@@ -1,0 +1,7 @@
+pyautogui
+pydirectinput
+pytesseract
+opencv-python
+numpy
+python-telegram-bot
+pynput

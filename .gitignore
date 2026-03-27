@@ -1,0 +1,15 @@
+venv/
+config.json
+output/
+# legacy root folder from older scripts (safe to delete; current dumps use output/debug_ocr/)
+debug_ocr/
+auto_trade_legacy.py
+current_trade.png
+failure_debug_clean.png
+auto_collector/
+.vscode/
+__pycache__/
+auto_trade.spec
+Tesseract-OCR/
+dist/
+build/
